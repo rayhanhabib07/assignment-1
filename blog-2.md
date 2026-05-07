@@ -1,7 +1,5 @@
 # TypeScript generics
 
-> ~8 min read · intermediate-ish · *probably has typos, sorry*
-
 Okay so I've been learning TypeScript for a few days now and the one thing that kept making me nervous was this:
 
 ```ts
